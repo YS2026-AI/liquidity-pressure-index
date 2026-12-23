@@ -80,4 +80,4 @@ python liquidity_pressure_index.py
 
 ---
 
-*Last updated: 2026-12-22 05:20 UTC*
+*Last updated: 2026-12-23 04:36 UTC*
